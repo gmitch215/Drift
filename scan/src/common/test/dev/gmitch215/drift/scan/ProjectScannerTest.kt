@@ -1213,7 +1213,7 @@ class ProjectScannerTest {
         assertEquals("22.2.3", got["project.npm.@angular/core"])
         assertEquals("0.88.0", got["project.npm.react-native"])
         assertEquals("7.10.0", got["project.npm.@prisma/client"])
-        assertEquals("4.6.1", got["project.npm.nuxt"])
+        assertEquals("4.6.3", got["project.npm.nuxt"])
         assertEquals(">=20.9.0", got["project.npm.next.requires.node"])
         assertEquals(">=22.22.0", got["project.npm.astro.requires.node"])
         assertEquals("3", got["project.npm.lockfile-version"])

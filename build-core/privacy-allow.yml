@@ -191,6 +191,10 @@
 - path: 'tools/src/jvm/test/dev/gmitch215/drift/tools/corpus/CorpusTest.kt'
   category: network
   reason: 'synthetic private address in a test input'
+- path: 'fixtures/projects/npm-frameworks/package-lock.json'
+  value: 'i@izs.me'
+  category: email
+  reason: 'public npm maintainer address inside the registry deprecation notice for glob 10.5.0, copied verbatim into the lockfile'
 - path: 'fixtures/projects/composer-real/composer.lock'
   value: 'daniel@dantleech.com'
   category: email
