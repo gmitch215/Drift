@@ -978,7 +978,7 @@ ecosystems
     files        build.gradle.kts, settings.gradle.kts
     manager      gradle wrapper
     lockfiles    none
-    pin          gradle 9.8.2 (gradle wrapper, gradle/wrapper/gradle-wrapper.properties:3)
+    pin          gradle 9.9.2 (gradle wrapper, gradle/wrapper/gradle-wrapper.properties:3)
     note         Gradle tasks and Maven goals are not read
 not read: any ecosystem not listed above (for example Cargo, Gemfile, .NET project files)
 
