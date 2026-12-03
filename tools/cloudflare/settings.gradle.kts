@@ -4,7 +4,7 @@ pluginManagement {
     plugins {
         kotlin("jvm") version kotlinVersion
         kotlin("multiplatform") version kotlinVersion
-        id("dev.gmitch215.bytebox") version "1.0.3"
+        id("dev.gmitch215.bytebox") version "1.0.4"
     }
 
     repositories {
